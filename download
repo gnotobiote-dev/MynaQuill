@@ -1,0 +1,4 @@
+*.bat text eol=crlf
+*.bcmap binary
+*.syso binary
+*.ico binary
