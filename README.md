@@ -5,6 +5,8 @@
 マイナンバーカードの署名用電子証明書で、PDFにデジタル署名するWindows用ソフトです。
 Acrobatの有料版は要りません。
 
+作った経緯と仕組みの解説：[マイナンバーカードで PDF にデジタル署名する Windows アプリを Claude に作らせた（Qiita）](https://qiita.com/gnot/items/8947e833a7001782d85f)
+
 > **非公式のソフトです。** 個人が作ったもので、国や公的機関とは関係ありません。
 
 ![画面](docs/screenshot.png)
