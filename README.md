@@ -1,3 +1,5 @@
+<img src="icon/mynaquill.svg" width="96" height="96" alt="MynaQuillのアイコン">
+
 # MynaQuill（マイナクイル）
 
 マイナンバーカードの署名用電子証明書で、PDFにデジタル署名するWindows用ソフトです。
