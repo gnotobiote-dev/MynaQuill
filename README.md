@@ -62,7 +62,7 @@ Go 1.22以降を入れ、`build.bat` を実行します。Goの標準ライブ�
 |---|---|
 | OS | Windows 11 Pro 26H2（OSビルド 26300.10253） |
 | ICカードリーダー | ソニー PaSoRi RC-S380 |
-| 署名の検証 | Acrobat Pro DC（2015） |
+| 署名の検証 | Acrobat Pro DC（2015）、Acrobat Reader（無料版） |
 | MynaQuill | v1.8.1 |
 
 Windows 10や、ほかの対応リーダーでも動く見込みですが、確認していません。不具合の報告は歓迎しますが、対応は約束できません。
